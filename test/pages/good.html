@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A page without faults</title>
+<style>body{font:16px/1.5 Arial,sans-serif;margin:0;color:#222;background:#fff}main{padding:24px}h1{font-size:28px}
+a{color:#0645ad}.menu a{display:inline-block;padding:12px}button{font:inherit;padding:10px 16px;background:#114488;color:#fff;border:0}button:focus-visible{outline:3px solid #d08000;outline-offset:2px}
+.check input{position:absolute;opacity:0}.check span{display:inline-block;width:20px;height:20px;border:2px solid #333;vertical-align:middle}.check input:focus-visible+span{outline:3px solid #d08000}
+.dark{background:linear-gradient(90deg,#101820,#203040);color:#fff;padding:20px}.hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.scroll{overflow-x:auto}.scroll table{width:900px}
+.backdrop{height:20px}.menu{display:flex;flex-wrap:wrap}@media(prefers-reduced-motion:no-preference){.turn{animation:t 2s linear infinite}}.turn{width:40px;height:40px;background:#114488}@keyframes t{to{transform:rotate(1turn)}}</style>
+</head>
+<body>
+<nav class="menu"><a href="#a">Home</a><a href="#b">Prices</a><a href="#c">Contact</a></nav>
+<main>
+<h1>Bicycle repairs</h1>
+<p>We mend bicycles of every make, and <a href="#more">our price list</a> tells you what it costs before you leave yours here.</p>
+<h2 id="a">Book a repair</h2>
+<form>
+<p><label>Name <input name="name" autocomplete="name"></label></p>
+<p><label for="mail">E-mail</label> <input id="mail" type="email" placeholder="you@example.org"></p>
+<p><input type="search" aria-label="Search the shop"></p>
+<p><label class="check"><input type="checkbox"><span></span> Call me when it is ready</label></p>
+<p><label>Bicycle <select><option>City</option><option>Race</option></select></label></p>
+<fieldset><legend>When</legend><label><input type="radio" name="when"> Morning</label> <label><input type="radio" name="when"> Evening</label></fieldset>
+<button type="button">Send</button>
+</form>
+<img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Crect width='80' height='40' fill='gray'/%3E%3C/svg%3E" alt="The workshop">
+<img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='4'%3E%3Crect width='80' height='4' fill='gray'/%3E%3C/svg%3E" alt="">
+<div class="turn"></div>
+<h2>Opening hours</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Opening hours"><table><tr><th>Day</th><th>Open</th></tr><tr><td>Monday</td><td>9 to 18</td></tr></table></div>
+<p class="dark">We are closed on public holidays.</p>
+<div class="backdrop" id="backdrop"></div>
+<p class="hidden">Only for screen readers</p>
+</main>
+<script>document.getElementById('backdrop').addEventListener('click', () => {}); document.addEventListener('click', () => {});</script>
+</body></html>

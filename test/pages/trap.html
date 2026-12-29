@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trap</title>
+<style>body{font:16px/1.5 Arial,sans-serif;margin:0;color:#222;background:#fff}main{padding:24px}h1{font-size:28px}
+button{padding:10px}button:focus{outline:3px solid #000}</style>
+</head>
+<body><main><h1>Trap</h1><p><button>Before</button></p>
+<div id="box"><button id="first" data-expect="trap">First</button> <button id="last">Last</button></div>
+<p><button>After</button></p></main>
+<script>
+document.getElementById('box').addEventListener('keydown', (event) => {
+  if (event.key !== 'Tab') return;
+  event.preventDefault();
+  document.getElementById(document.activeElement.id === 'first' ? 'last' : 'first').focus();
+});
+</script></body></html>

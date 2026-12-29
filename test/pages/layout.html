@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layout</title>
+<style>body{font:16px/1.5 Arial,sans-serif;margin:0;color:#222;background:#fff}main{padding:24px}h1{font-size:28px}
+.wide{width:700px;background:#eee}.icons a{display:inline-block;width:16px;height:16px;background:#335;margin-right:2px}.fixed{height:26px;width:215px;overflow:hidden;background:#eee}
+.spin{width:30px;height:30px;background:#335;animation:s 1s linear infinite}@keyframes s{to{transform:rotate(1turn)}}</style>
+</head>
+<body><main><h1>Layout</h1>
+<div class="wide" data-expect="narrow">A box that is always 700 pixels wide, however small the screen is, so part of it is gone.</div>
+<p class="icons"><a href="#1" aria-label="One" data-expect="target"></a><a href="#2" aria-label="Two" data-expect="target"></a><a href="#3" aria-label="Three" data-expect="target"></a></p>
+<p>A short <a href="#4">link</a> inside a sentence may be as low as the line.</p>
+<p><a href="#5" aria-label="Alone" style="display:inline-block;width:16px;height:16px;background:#335"></a></p>
+<div class="fixed" data-expect="spacing">This line fits only just now</div>
+<div class="spin" data-expect="motion"></div>
+</main></body></html>

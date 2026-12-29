@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contrast</title>
+<style>body{font:16px/1.5 Arial,sans-serif;margin:0;color:#222;background:#fff}main{padding:24px}h1{font-size:28px}
+div{padding:12px}.photo{background:linear-gradient(90deg,#000 0%,#fff 100%);color:#fff;font-size:18px}.half{background:#fff;color:#000}.large{font-size:32px}</style>
+</head>
+<body><main><h1>Contrast</h1>
+<p style="color:#999" data-expect="contrast">Grey letters on white paper</p>
+<p style="color:#767676">Grey letters that are just dark enough</p>
+<p style="color:#777" data-expect="contrast">Grey letters that are just too light</p>
+<p class="large" style="color:#888">Large grey letters may be lighter</p>
+<p class="large" style="color:#aaa" data-expect="contrast">But not as light as this</p>
+<div class="photo" data-expect="contrast">White letters that run from a dark side to a light side of the same picture and get lost on their way there, because nobody looked</div>
+<div style="background:#114488;color:#fff">White on blue</div>
+<div class="half" style="opacity:.4" data-expect="contrast">Black letters made see-through</div>
+<p><input aria-label="City" placeholder="Pale hint" style="font:inherit" id="pale" data-expect="contrast"><style>#pale::placeholder{color:#bbb}</style></p>
+<p><button disabled style="color:#ccc">Not available</button></p>
+<p style="height:1400px"></p><p style="color:#aaa" data-expect="contrast">Further down the page</p>
+</main></body></html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" data-expect="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Names</title>
+<style>body{font:16px/1.5 Arial,sans-serif;margin:0;color:#222;background:#fff}main{padding:24px}h1{font-size:28px}
+a,button{display:inline-block;min-width:30px;min-height:30px}</style>
+</head>
+<body><main><h1>Names</h1>
+<p><button data-expect="nameless"><svg width="16" height="16"><rect width="16" height="16"/></svg></button></p>
+<p><a href="#x" data-expect="nameless"><span style="display:block;width:20px;height:20px;background:#333"></span></a></p>
+<p><button aria-label="Close"><svg width="16" height="16"><rect width="16" height="16"/></svg></button></p>
+<p><input data-expect="field" name="q"></p>
+<p><select data-expect="field"><option>One</option></select></p>
+<p><input data-expect="placeholder" placeholder="Your city"></p>
+<p><img data-expect="image" width="60" height="40" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"></p>
+<p><img data-expect="image" alt="IMG_2043.jpg" width="60" height="40" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"></p>
+<p><iframe data-expect="frame" srcdoc="&lt;p&gt;A map&lt;/p&gt;" width="200" height="80"></iframe></p>
+<p><input aria-label="Code" aria-describedby="nowhere" data-expect="reference"></p>
+</main></body></html>

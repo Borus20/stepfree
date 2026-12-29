@@ -1,0 +1,25 @@
+{
+  "name": "stepfree",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checks a website for people who use a keyboard, a screen reader or large text",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "bin": {
+    "stepfree": "src/cli.ts"
+  },
+  "scripts": {
+    "check": "node src/cli.ts",
+    "test": "node --test test/*.test.ts",
+    "types": "tsc --noEmit",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "prettier": "^3.6.0",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

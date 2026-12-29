@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Focus</title>
+<style>body{font:16px/1.5 Arial,sans-serif;margin:0;color:#222;background:#fff}main{padding:24px}h1{font-size:28px}
+button,a{font:inherit;padding:10px}.plain:focus{outline:0}.glow:focus{outline:0;box-shadow:0 0 0 3px #d08000}.under:focus{outline:0;text-decoration:underline}.away{position:absolute;left:-900px}
+.bar{position:fixed;bottom:0;left:0;right:0;height:120px;background:#223;color:#fff;z-index:5}.low{position:fixed;bottom:40px;left:200px}.card{cursor:pointer;padding:20px;border:1px solid #555;margin:20px 0}</style>
+</head>
+<body><main><h1>Focus</h1>
+<p><button class="plain" data-expect="focusUnseen">No sign of focus</button></p>
+<p><button class="glow">A glow</button></p>
+<p><button class="under">A line under the text</button></p>
+<p><a class="away" href="#x" data-expect="focusHidden">Forgotten menu</a></p>
+<p><button class="low" data-expect="focusCovered">Under the bar</button></p>
+<div class="card" onclick="void 0" data-expect="mouseOnly">Open the card</div>
+<div class="card" id="listened" data-expect="mouseOnly"><b>Open <i>the other card</i></b></div>
+<div class="card" tabindex="0" role="button">Reachable card</div>
+<p><button onfocus="this.blur()" data-expect="mouseOnly">Shy button</button></p>
+<p><button class="glow">Another glow</button></p>
+<p style="height:200px"></p></main><div class="bar">We use cookies.</div>
+<script>document.getElementById('listened').addEventListener('click', () => {});</script></body></html>
